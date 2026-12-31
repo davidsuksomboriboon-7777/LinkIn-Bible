@@ -1,0 +1,6 @@
+{
+  "name": "LinkIn Bible",
+  "description": "A calming bilingual Thai/English scripture companion matching Bible verses to how you feel, powered by YouVersion references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
